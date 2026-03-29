@@ -1,0 +1,47 @@
+spring:
+  application:
+    name: seatsync
+
+  profiles:
+    active: dev
+
+  jpa:
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: true
+
+  ai:
+    openai:
+      api-key: ${OPENAI_API_KEY:sk-placeholder}
+      base-url: ${OPENAI_BASE_URL:https://api.openai.com}
+      chat:
+        options:
+          model: ${AI_MODEL:gpt-3.5-turbo}
+          temperature: 0.7
+
+server:
+  port: 8080
+  servlet:
+    context-path: /api/v1
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+  api-docs:
+    path: /api-docs
+
+seatsync:
+  booking:
+    lock-ttl-minutes: 5
+    cleanup-cron: "0 */1 * * * *"   # every 1 minute
+  razorpay:
+    key-id: ${RAZORPAY_KEY_ID:rzp_test_placeholder}
+    key-secret: ${RAZORPAY_KEY_SECRET:placeholder_secret}
+  jwt:
+    secret: ${JWT_SECRET:c2VhdHN5bmMtand0LXNlY3JldC1rZXktZm9yLWRldi1vbmx5LTMyLWJ5dGVz}
+    expiration-ms: 86400000
+    
+logging:
+  level:
+    org.hibernate.SQL: WARN

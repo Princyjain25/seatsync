@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700&display=swap');
+
+body {
+  @apply bg-bg-dark text-white/80;
+  font-family: 'Raleway', system-ui, sans-serif;
+}
+
+.font-display {
+  font-family: 'Raleway', system-ui, sans-serif;
+  font-weight: 600;
+}
+
+.glass {
+  background: rgba(66, 71, 105, 0.5);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(107, 111, 157, 0.2);
+}
+
+.glass-light {
+  background: rgba(66, 71, 105, 0.3);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(107, 111, 157, 0.12);
+}
+
+.glass-hover:hover {
+  background: rgba(66, 71, 105, 0.65);
+  border-color: rgba(249, 177, 122, 0.2);
+  box-shadow: 0 12px 40px rgba(249, 177, 122, 0.08);
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #2d3250;
+}
+::-webkit-scrollbar-thumb {
+  background: #424769;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #f9b17a;
+}
