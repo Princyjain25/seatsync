@@ -1,4 +1,4 @@
-# 🎟️ SeatSync
+# SeatSync
 
 **Real-time event ticket booking platform with distributed seat locking**
 
